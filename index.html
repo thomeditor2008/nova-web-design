@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Mon premier site web</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="#">Accueil</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <h1>Nova Web Design</h1>
+        <img src="photo.jpg" alt="Création web">
+        <p>Nous créons des sites web professionnels.</p>
+        <button id="soumission">Obtenir une soumission</button>
+        <p id="message"></p>
+    </section>
+
+    <section id="services">
+        <h2>Nos services</h2>
+
+        <div class="services-container">
+
+            <div class="card">
+                <h3>Création web</h3>
+                <p>Des sites modernes et performants.</p>
+            </div>
+
+            <div class="card">
+                <h3>Design</h3>
+                <p>Une identité visuelle unique.</p>
+            </div>
+
+            <div class="card">
+                <h3>SEO</h3>
+                <p>Améliorez votre visibilité sur Google.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contactez-nous</h2>
+        <p>Parlons de votre prochain projet.</p>
+        <input type="text" id="nom" placeholder="Votre nom">
+        <input type="email" id="email" placeholder="Votre courriel">
+        <input type="tel" id="telephone" placeholder="Numéro de téléphone">
+        <button id="envoyer">Envoyer</button>
+        <p id="resultat"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Nova Web Design</p>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+
+</html>

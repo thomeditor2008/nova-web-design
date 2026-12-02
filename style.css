@@ -1,0 +1,123 @@
+body {
+    background-color: #111827;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    font-size: 50px;
+    color: #60a5fa;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button {
+    background-color: #54d322;
+    color: white;
+    border: none;
+    border-radius: 0px;
+    font-size: 12px;
+    padding: 18px 36px;
+    transition: all 2s ease;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #ea580c;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 26px;
+}
+
+.hero {
+    padding: 80px 20px;
+}
+
+.services-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.card {
+    background-color: #1e293b;
+    padding: 30px;
+    border-radius: 15px;
+    width: 200px;
+}
+
+.card h3 {
+    color: #60a5fa;
+}
+
+#contact {
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+
+footer {
+    background-color: #0b1120;
+    padding: 20px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+img {
+    width: 70%;
+    border-radius: 20px;
+    border: 3px solid blue;
+    transition: all 0.5s ease;
+}
+
+img:hover {
+    transform: scale(1.1);
+    border: 15px solid rgb(255, 166, 0);
+}
+
+button:hover {
+    background-color: orange;
+    border-radius: 15px;
+    transform: scale(1.1);
+}
+
+input {
+    width: 250px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: white;
+    color: black;
+    border: none;
+}
