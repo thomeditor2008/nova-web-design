@@ -1,67 +1,212 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 
 <head>
-    <title>Mon premier site web</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nova Digital Studio - Création de sites web modernes et personnalisés.">
+    <title>Nova Digital Studio | Agence Web</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+
     <header>
-        <button id="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+        <a href="#" class="logo">NOVA<span>.</span></a>
+
+        <button id="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
 
         <nav id="menu">
             <a href="#">Accueil</a>
+            <a href="#portfolio">Portfolio</a>
             <a href="#services">Services</a>
-            <a href="#contact">Contact</a>
+            <a href="#about">À propos</a>
+            <a href="#contact" class="nav-cta">Contact</a>
         </nav>
     </header>
-    <section class="hero">
-        <h1>Nova Digital Studio</h1>
-        <img src="photo.jpg" alt="Création web">
-        <p>Nous créons des sites web professionnels.</p>
-        <button id="soumission">Obtenir une soumission</button>
-        <p id="message"></p>
-    </section>
 
-    <section id="services">
-        <h2>Nos services</h2>
+    <main>
 
-        <div class="services-container">
+        <section class="hero">
 
-            <div class="card">
-                <h3>Création web</h3>
-                <p>Des sites modernes et performants.</p>
+            <div class="tag">✦ STUDIO CRÉATIF NUMÉRIQUE</div>
+
+            <h1>Votre vision.<br>
+                <span>Notre expertise.</span>
+            </h1>
+
+            <p class="hero-description">
+                Des expériences numériques modernes, élégantes
+                et conçues pour faire grandir votre entreprise.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-primary">Démarrer un projet ↗</a>
+                <a href="#services" class="btn-secondary">Nos services</a>
             </div>
 
-            <div class="card">
-                <h3>Design</h3>
-                <p>Une identité visuelle unique.</p>
+            <div class="hero-image">
+                <div class="browser-bar">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <p>Nova Digital Studio</p>
+                </div>
+                <img src="photo.jpg" alt="Illustration de création de sites web">
             </div>
 
-            <div class="card">
-                <h3>SEO</h3>
-                <p>Améliorez votre visibilité sur Google.</p>
+        </section>
+
+        <section id="services">
+
+            <span class="section-label">NOTRE EXPERTISE</span>
+
+            <h2>Bien plus qu'un site web.</h2>
+
+            <p class="section-description">
+                Des solutions pensées pour votre entreprise.
+            </p>
+
+            <div class="services-container">
+
+                <div class="card reveal">
+                    <div class="card-icon">&lt;/&gt;</div>
+                    <h3>Création web</h3>
+                    <p>Des sites modernes, rapides et adaptés à tous les écrans.</p>
+                </div>
+
+                <div class="card reveal">
+                    <div class="card-icon">◇</div>
+                    <h3>Design digital</h3>
+                    <p>Une identité visuelle unique qui vous distingue de la concurrence.</p>
+                </div>
+
+                <div class="card reveal">
+                    <div class="card-icon">↗</div>
+                    <h3>Référencement</h3>
+                    <p>Une structure optimisée pour améliorer votre visibilité sur Google.</p>
+                </div>
+
             </div>
 
-        </div>
-    </section>
+        </section>
 
-    <section id="contact">
-        <h2>Contactez-nous</h2>
-        <p>Parlons de votre prochain projet.</p>
-        <input type="text" id="nom" placeholder="Votre nom">
-        <input type="email" id="email" placeholder="Votre courriel">
-        <input type="tel" id="telephone" placeholder="Numéro de téléphone">
-        <button id="envoyer">Envoyer</button>
-        <p id="resultat"></p>
-    </section>
+        <section id="portfolio">
+
+            <span class="section-label">NOTRE PORTFOLIO</span>
+
+            <h2>Des idées qui prennent vie.</h2>
+
+            <p class="section-description">
+                Découvrez notre approche du design
+                à travers nos projets.
+            </p>
+
+            <div class="portfolio-grid">
+
+                <article class="portfolio-card reveal">
+
+                    <img src="axion.png" alt="Site AXION Construction">
+
+                    <div class="portfolio-info">
+
+                        <span class="project-category">
+                            CONSTRUCTION · DESIGN WEB
+                        </span>
+
+                        <h3>AXION Construction</h3>
+
+                        <p>
+                            Site vitrine premium avec galerie interactive,
+                            animations et filtres de réalisations.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Responsive</span>
+                        </div>
+
+                        <a href="https://thomeditor2008.github.io/axion-construction/" target="_blank"
+                            rel="noopener noreferrer" class="btn-primary">
+                            Découvrir le projet ↗
+                        </a>
+
+                        <small>Projet de démonstration</small>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section id="about">
+
+            <span class="section-label">L'APPROCHE NOVA</span>
+
+            <h2>Chaque détail compte.</h2>
+
+            <p class="section-description">
+                Nous privilégions la qualité, la simplicité
+                et l'expérience utilisateur.
+            </p>
+
+            <div class="benefits">
+                <div>✓ Design sur mesure</div>
+                <div>✓ Compatible mobile</div>
+                <div>✓ Performance</div>
+                <div>✓ Accompagnement</div>
+            </div>
+
+        </section>
+
+        <section id="contact">
+
+            <span class="section-label">VOTRE PROCHAIN PROJET</span>
+
+            <h2>Créons quelque chose<br>d'exceptionnel.</h2>
+
+            <p class="section-description">
+                Parlons de vos idées et de vos objectifs.
+            </p>
+
+            <form id="contact-form">
+
+                <label for="nom">Votre nom</label>
+                <input type="text" id="nom" placeholder="Nom complet" required>
+
+                <label for="email">Votre courriel</label>
+                <input type="email" id="email" placeholder="exemple@courriel.com" required>
+
+                <label for="telephone">Votre téléphone</label>
+                <input type="tel" id="telephone" placeholder="Numéro de téléphone" required>
+
+                <label for="projet">Votre projet</label>
+                <textarea id="projet" placeholder="Décrivez votre projet..." rows="5"></textarea>
+
+                <button type="submit" id="envoyer" class="btn-primary">
+                    Démarrer mon projet ↗
+                </button>
+
+                <p id="resultat" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+    </main>
 
     <footer>
-        <p>© 2026 Nova Web Design</p>
+        <a href="#" class="logo">NOVA<span>.</span></a>
+        <p>Conçu avec passion. Pensé pour l'avenir.</p>
+        <p>© 2026 Nova Digital Studio</p>
     </footer>
+
     <script src="scripts.js"></script>
+
 </body>
 
 </html>
