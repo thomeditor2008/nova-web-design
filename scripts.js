@@ -25,3 +25,6 @@ document.getElementById("envoyer").onclick = function () {
         resultat.style.color = "lightgreen";
     }
 };
+document.getElementById("menu-toggle").onclick = function () {
+    document.getElementById("menu").classList.toggle("active");
+};

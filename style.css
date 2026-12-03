@@ -49,7 +49,7 @@ nav a:hover {
 
 nav {
     display: flex;
-    justify-content: flex-end;
+    justify-content: center;
     gap: 26px;
 }
 
@@ -120,4 +120,43 @@ input {
     background-color: white;
     color: black;
     border: none;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    #contact {
+        padding: 30px 10px;
+        gap: 10px;
+    }
+
+    .hero {
+        padding: 40px 10px;
+    }
+
+    #menu-toggle {
+        display: block;
+        background-color: transparent;
+        color: white;
+        font-size: 30px;
+    }
+
+    #menu {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    #menu.active {
+        display: flex;
+    }
 }
