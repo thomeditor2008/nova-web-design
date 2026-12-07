@@ -4,15 +4,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Nova Digital Studio - Création de sites web modernes et personnalisés.">
-    <title>Nova Digital Studio | Agence Web</title>
+    <meta name="description" content="Velnory Digital Studio - Création de sites web modernes et personnalisés.">
+    <title>Velnory Digital Studio | Agence Web</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="alternate" hreflang="fr" href="https://thomeditor2008.github.io/nova-web-design/">
+    <link rel="alternate" hreflang="en" href="https://thomeditor2008.github.io/nova-web-design/en.html">
 </head>
 
 <body>
 
     <header>
-        <a href="#" class="logo">NOVA<span>.</span></a>
+        <a href="#" class="logo">
+            <img src="logo-velnory.png" alt="VELNORY Digital Studio">
+        </a>
 
         <button id="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
 
@@ -22,6 +27,10 @@
             <a href="#services">Services</a>
             <a href="#about">À propos</a>
             <a href="#contact" class="nav-cta">Contact</a>
+            <div class="language-switch">
+                <a href="index.html" class="active">FR</a>
+                <a href="en.html">EN</a>
+            </div>
         </nav>
     </header>
 
@@ -50,9 +59,11 @@
                     <span></span>
                     <span></span>
                     <span></span>
-                    <p>Nova Digital Studio</p>
+                    <p>Velnory Digital Studio</p>
                 </div>
-                <img src="photo.jpg" alt="Illustration de création de sites web">
+
+                <img src="velnory-gold.png" alt="VELNORY Digital Studio">
+
             </div>
 
         </section>
@@ -145,7 +156,7 @@
 
         <section id="about">
 
-            <span class="section-label">L'APPROCHE NOVA</span>
+            <span class="section-label">L'APPROCHE Velnory</span>
 
             <h2>Chaque détail compte.</h2>
 
@@ -173,19 +184,20 @@
                 Parlons de vos idées et de vos objectifs.
             </p>
 
-            <form id="contact-form">
+
+            <form id="contact-form" action="https://formspree.io/f/mljnrnrn" method="POST">
 
                 <label for="nom">Votre nom</label>
-                <input type="text" id="nom" placeholder="Nom complet" required>
+                <input type="text" id="nom" name="nom" placeholder="Nom complet" required>
 
                 <label for="email">Votre courriel</label>
-                <input type="email" id="email" placeholder="exemple@courriel.com" required>
+                <input type="email" id="email" name="email" placeholder="exemple@courriel.com" required>
 
                 <label for="telephone">Votre téléphone</label>
-                <input type="tel" id="telephone" placeholder="Numéro de téléphone" required>
+                <input type="tel" id="telephone" name="telephone" placeholder="Numéro de téléphone" required>
 
                 <label for="projet">Votre projet</label>
-                <textarea id="projet" placeholder="Décrivez votre projet..." rows="5"></textarea>
+                <textarea id="projet" name="projet" placeholder="Décrivez votre projet..." rows="5" required></textarea>
 
                 <button type="submit" id="envoyer" class="btn-primary">
                     Démarrer mon projet ↗
@@ -200,9 +212,9 @@
     </main>
 
     <footer>
-        <a href="#" class="logo">NOVA<span>.</span></a>
+        <a href="#" class="logo">Velnory<span>.</span></a>
         <p>Conçu avec passion. Pensé pour l'avenir.</p>
-        <p>© 2026 Nova Digital Studio</p>
+        <p>© 2026 Velnory Digital Studio</p>
     </footer>
 
     <script src="scripts.js"></script>

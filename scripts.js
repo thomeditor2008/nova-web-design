@@ -27,43 +27,95 @@ document.querySelectorAll("#menu a").forEach(function (lien) {
 
 // Formulaire de contact
 
-const formulaire = document.getElementById("contact-form");
+// FORMULAIRE DE CONTACT FORMSPREE
 
-formulaire.addEventListener("submit", function (event) {
+
+// FORMULAIRE BILINGUE VELNORY
+
+const formulaire = document.getElementById("contact-form");
+const resultat = document.getElementById("resultat");
+const envoyer = document.getElementById("envoyer");
+
+const anglais = document.documentElement.lang === "en";
+
+formulaire.addEventListener("submit", async function (event) {
 
     event.preventDefault();
 
-    let nom = document.getElementById("nom").value.trim();
-    let email = document.getElementById("email").value.trim();
-    let telephone = document.getElementById("telephone").value.trim();
-    let resultat = document.getElementById("resultat");
+    const telephone = document.getElementById("telephone").value;
 
-    if (nom === "") {
+    if (telephone.replace(/\D/g, "").length < 10) {
 
-        resultat.textContent = "Veuillez entrer votre nom.";
+        resultat.textContent = anglais
+            ? "Please enter a valid phone number."
+            : "Veuillez entrer un numéro de téléphone valide.";
+
+        resultat.style.color = "#f87171";
+        return;
+
+    }
+
+    envoyer.disabled = true;
+
+    envoyer.textContent = anglais
+        ? "Sending..."
+        : "Envoi en cours...";
+
+    resultat.textContent = "";
+
+    try {
+
+        const reponse = await fetch(formulaire.action, {
+            method: "POST",
+            body: new FormData(formulaire),
+            headers: {
+                "Accept": "application/json"
+            }
+        });
+
+        if (reponse.ok) {
+
+            resultat.textContent = anglais
+                ? "Thank you! Your request has been successfully sent."
+                : "Merci ! Votre demande a bien été envoyée.";
+
+            resultat.style.color = "#86efac";
+
+            formulaire.reset();
+
+        } else {
+
+            resultat.textContent = anglais
+                ? "Unable to send your request. Please try again."
+                : "Impossible d'envoyer votre demande. Veuillez réessayer.";
+
+            resultat.style.color = "#f87171";
+
+        }
+
+    } catch (erreur) {
+
+        resultat.textContent = anglais
+            ? "Connection error. Please try again."
+            : "Erreur de connexion. Veuillez réessayer.";
+
         resultat.style.color = "#f87171";
 
-    } else if (!email.includes("@")) {
+    } finally {
 
-        resultat.textContent = "Veuillez entrer un courriel valide.";
-        resultat.style.color = "#f87171";
+        envoyer.disabled = false;
 
-    } else if (telephone.replace(/\D/g, "").length < 10) {
-
-        resultat.textContent = "Veuillez entrer un numéro de téléphone valide.";
-        resultat.style.color = "#f87171";
-
-    } else {
-
-        resultat.textContent = "Merci " + nom + " ! Formulaire validé. Aucun message envoyé (mode démonstration).";
-        resultat.style.color = "#86efac";
+        envoyer.textContent = anglais
+            ? "Start my project ↗"
+            : "Démarrer mon projet ↗";
 
     }
 
 });
-const observer = new IntersectionObserver(function(entries) {
 
-    entries.forEach(function(entry) {
+const observer = new IntersectionObserver(function (entries) {
+
+    entries.forEach(function (entry) {
 
         if (entry.isIntersecting) {
             entry.target.classList.add("visible");
@@ -75,6 +127,6 @@ const observer = new IntersectionObserver(function(entries) {
 
 }, { threshold: 0.2 });
 
-document.querySelectorAll(".reveal").forEach(function(element) {
+document.querySelectorAll(".reveal").forEach(function (element) {
     observer.observe(element);
 });

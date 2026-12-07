@@ -585,3 +585,176 @@ footer p {
         padding: 20px;
     }
 }
+
+/* IDENTITE VELNORY BLACK & GOLD */
+
+:root {
+    --background: #09090b;
+    --surface: #141416;
+    --primary: #d4af37;
+    --text: #ffffff;
+    --muted: #a1a1aa;
+    --border: rgba(212, 175, 55, 0.15);
+}
+
+/* LOGO */
+
+.logo span {
+    color: #d4af37;
+}
+
+/* NAVIGATION */
+
+nav a:hover {
+    color: #d4af37;
+}
+
+.nav-cta:hover {
+    border-color: #d4af37;
+}
+
+/* ACCUEIL */
+
+.hero {
+    background: radial-gradient(ellipse at 50% 0%,
+            rgba(212, 175, 55, 0.08),
+            transparent 65%);
+}
+
+h1 span {
+    background: linear-gradient(90deg, #d4af37, #f5d78e);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.tag {
+    color: #d4af37;
+    background: rgba(212, 175, 55, 0.05);
+    border-color: rgba(212, 175, 55, 0.25);
+}
+
+/* BOUTONS */
+
+.btn-primary {
+    background: linear-gradient(135deg, #d4af37, #b8962e);
+    color: #09090b;
+    box-shadow: 0 8px 30px rgba(212, 175, 55, 0.12);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #f5d78e, #d4af37);
+    box-shadow: 0 12px 35px rgba(212, 175, 55, 0.25);
+}
+
+/* IMAGE PRINCIPALE */
+
+.hero-image {
+    box-shadow: 0 20px 70px rgba(212, 175, 55, 0.08);
+}
+
+/* SERVICES */
+
+.section-label,
+.project-category {
+    color: #d4af37;
+}
+
+.card {
+    background: linear-gradient(145deg, #191919, #101010);
+}
+
+.card:hover,
+.portfolio-card:hover {
+    border-color: #d4af37;
+}
+
+.card-icon {
+    background: rgba(212, 175, 55, 0.08);
+    color: #d4af37;
+}
+
+/* PORTFOLIO ET AVANTAGES */
+
+.project-tags span,
+.benefits div {
+    color: #e5d3a0;
+    background: rgba(212, 175, 55, 0.03);
+}
+
+/* FORMULAIRE */
+
+#contact {
+    background: radial-gradient(ellipse at 50% 100%,
+            rgba(212, 175, 55, 0.08),
+            transparent 70%);
+}
+
+input,
+textarea {
+    background: #141416;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #d4af37;
+    border-color: #d4af37;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 200px;
+    height: auto;
+    display: block;
+}
+
+@media (max-width: 600px) {
+    .logo img {
+        width: 150px;
+    }
+}
+
+header {
+    padding: 12px 5%;
+    background: #09090b;
+}
+
+.logo img {
+    width: 200px;
+    height: 55px;
+    object-fit: cover;
+    display: block;
+}
+
+/* SELECTEUR DE LANGUE */
+
+.language-switch {
+    display: flex;
+    gap: 4px;
+    border: 1px solid #d4af3740;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+.language-switch a {
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 5px;
+    color: #a1a1aa;
+    transition: 0.3s ease;
+}
+
+.language-switch a.active {
+    background: #d4af37;
+    color: #09090b;
+}
+
+.language-switch a:hover {
+    background: #d4af37;
+    color: #09090b;
+}
