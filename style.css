@@ -530,7 +530,9 @@ footer p {
 
 .portfolio-card img {
     width: 100%;
+    height: auto;
     display: block;
+    object-fit: contain;
     transition: transform 0.5s ease;
 }
 
@@ -757,4 +759,224 @@ header {
 .language-switch a:hover {
     background: #d4af37;
     color: #09090b;
+}
+
+/* PROCESSUS DE CREATION */
+
+#process {
+    text-align: center;
+}
+
+#process .section-description {
+    margin: 0 auto 50px;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.process-card {
+    position: relative;
+    background: #141416;
+    border: 1px solid rgba(212, 175, 55, 0.15);
+    border-radius: 18px;
+    padding: 35px 25px;
+    text-align: left;
+    transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.process-number {
+    display: block;
+    font-size: 48px;
+    font-weight: 700;
+    color: #d4af37;
+    margin-bottom: 25px;
+}
+
+.process-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: #ffffff;
+}
+
+.process-card p {
+    color: #a1a1aa;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.process-card:hover {
+    transform: translateY(-8px);
+    border-color: #d4af37;
+    box-shadow: 0 10px 35px rgba(212, 175, 55, 0.08);
+}
+
+/* TABLETTE */
+
+@media (max-width: 1000px) {
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* TELEPHONE */
+
+@media (max-width: 600px) {
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* POURQUOI VELNORY */
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    max-width: 1100px;
+    margin: 50px auto 0;
+}
+
+.why-card {
+    background: #141416;
+    border: 1px solid rgba(212, 175, 55, 0.15);
+    border-radius: 18px;
+    padding: 35px;
+    text-align: left;
+    transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.why-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    background: rgba(212, 175, 55, 0.08);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 12px;
+    font-size: 28px;
+    color: #d4af37;
+    margin-bottom: 25px;
+}
+
+.why-card h3 {
+    font-size: 22px;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.why-card p {
+    color: #a1a1aa;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.why-card:hover {
+    transform: translateY(-6px);
+    border-color: #d4af37;
+    box-shadow: 0 10px 35px rgba(212, 175, 55, 0.08);
+}
+
+/* VERSION MOBILE */
+
+@media (max-width: 600px) {
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .why-card {
+        padding: 25px;
+    }
+}
+
+/* FAQ PREMIUM */
+
+#faq {
+    text-align: center;
+}
+
+.faq-container {
+    max-width: 850px;
+    margin: 50px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.faq-item {
+    background: #141416;
+    border: 1px solid rgba(212, 175, 55, 0.15);
+    border-radius: 14px;
+    text-align: left;
+    transition: border-color 0.3s, background 0.3s;
+}
+
+.faq-item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 25px;
+    font-size: 17px;
+    font-weight: 600;
+    color: #ffffff;
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    color: #d4af37;
+    font-size: 26px;
+    flex-shrink: 0;
+}
+
+.faq-item[open] summary::after {
+    content: "−";
+}
+
+.faq-item[open] {
+    border-color: #d4af37;
+    background: #181816;
+}
+
+.faq-item:hover {
+    border-color: #d4af37;
+}
+
+.faq-item p {
+    padding: 0 25px 25px;
+    color: #a1a1aa;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.faq-item summary:focus-visible {
+    outline: 2px solid #d4af37;
+    outline-offset: 4px;
+    border-radius: 14px;
+}
+
+/* FAQ MOBILE */
+
+@media (max-width: 600px) {
+
+    .faq-item summary {
+        padding: 20px;
+        font-size: 15px;
+    }
+
+    .faq-item p {
+        padding: 0 20px 20px;
+    }
+
 }
